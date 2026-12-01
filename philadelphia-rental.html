@@ -1,0 +1,54 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Philadelphia rental or the S&amp;P 500? | Gonghui Lin</title>
+  <meta name="description" content="A ten-year Philadelphia rental case study with matched cash contributions, an editable Excel model, and a break-even property management fee.">
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <a class="skip" href="#main">Skip to content</a>
+  <header class="masthead wrap">
+    <a class="brand" href="index.html">Data analysis portfolio</a>
+    <nav aria-label="Main navigation"><a href="index.html">Gonghui Lin</a></nav>
+  </header>
+  <main id="main" class="article wrap">
+    <header class="article-intro">
+      <p class="meta">Philadelphia · January 2015 – December 2024</p>
+      <h1>A Philadelphia rowhouse or the S&amp;P 500?</h1>
+      <p class="lede">A professionally managed rental finished <strong>$18,556 ahead</strong> in the base case. When vacancy and repairs rose, the stock fund finished <strong>$16,662 ahead</strong>.</p>
+      <div class="file-actions"><a class="button" href="rental-comparison.xlsx" download>Download the Excel model</a><a href="#evidence">See methods and sources</a></div>
+    </header>
+    <figure class="figure">
+      <h2>How wealth accumulated over ten years</h2>
+      <img src="wealth-chart.png" alt="Year-end balances from 2015 through 2024. In December 2024, the rental was worth $115,909 after a modeled sale and the S&amp;P 500 fund was worth $97,352.">
+      <figcaption>Nominal dollars before income taxes. Rental wealth includes cash and estimated proceeds after selling costs and mortgage payoff. The fund received the same cash contributions and reinvested dividends.</figcaption>
+    </figure>
+    <section class="article-row">
+      <h2>The comparison</h2>
+      <div>
+        <p>Both investors started with <strong>$24,795</strong>. The property investor bought an $87,000 three-bedroom rowhouse with 25% down and borrowed the balance. Whenever the rent reserve fell short, both investors added the same amount. Those additional contributions totaled $5,626 each.</p>
+        <p>The $87,000 purchase price was the median of 1,967 screened rowhouse sales in the quarter before the study began. Applying Philadelphia’s broader three-bedroom home-value index to that price gives a modeled resale value of $177,292. Actual homes differ in condition, location, and upkeep.</p>
+      </div>
+    </section>
+    <section class="article-row">
+      <h2>What changed the winner?</h2>
+      <div>
+        <p>The base case assumed 8% vacancy, annual repairs and replacements of 1.5% of the property value, and an 8% management fee on collected rent. Holding the other assumptions fixed, the investments tied at a <strong>17.1% management fee</strong>.</p>
+        <p>Raising vacancy to 12% and repairs to 2.5% reversed the result. The rental needed more cash along the way, which gave the stock investor more to invest as well. In that scenario the fund finished ahead even when the recurring management fee was set to zero.</p>
+      </div>
+    </section>
+    <section class="article-row">
+      <h2 id="evidence">Evidence and assumptions</h2>
+      <div>
+        <p>SQL joins connect Philadelphia deed records with property assessments. Python filters the sales and estimates annual rent from weighted Census responses for three-bedroom attached homes. That rental category includes twins as well as rowhouses. The 2020 rent is interpolated between 2019 and 2021. <a href="https://opendataphilly.org/datasets/real-estate-transfers/">Philadelphia deeds</a> · <a href="https://www.census.gov/programs-surveys/acs/microdata/access.html">Census housing microdata</a></p>
+        <p>The stock comparison uses monthly total returns from the iShares Core S&amp;P 500 ETF. The model uses estimates for financing, insurance, vacancies, repairs, and transaction costs. The Excel workbook includes the monthly cash flows, sensitivity checks, and source documentation. <a href="https://www.ishares.com/us/products/239726/ishares-core-sp-500-etf">iShares fund data</a> · <a href="https://www.zillow.com/research/data/">Zillow home values</a></p>
+        <p>AI assistance supported data extraction, coding, and model preparation. The scripts and input snapshots are available with the workbook. <a href="rental-analysis.zip" download>Download the complete analysis (.zip)</a></p>
+      </div>
+    </section>
+    <p class="return"><a href="index.html">Back to portfolio</a></p>
+  </main>
+  <footer class="wrap"><span>Gonghui Lin</span><span>Philadelphia, PA</span></footer>
+</body>
+</html>
